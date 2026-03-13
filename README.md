@@ -1,4 +1,4 @@
-# Claude CLI 额度耗尽自动恢复脚本
+# Claude CLI 限流等待与额度恢复后自动启动脚本
 
 ## 简介
 
@@ -132,4 +132,3 @@ CLAUDE_EXTRA_WAIT=300 bash ~/.claude/shell-scripts/claude-auto-resume.sh
 CLAUDE_WORK_DIR=~/project \
 nohup bash ~/.claude/shell-scripts/claude-bg-resume.sh "继续修复测试失败" &
 ```
-
